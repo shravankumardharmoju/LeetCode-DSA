@@ -14,4 +14,16 @@
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shravankumardharmoju/LeetCode-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Array
+|  |
+| ------- |
+| [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/shravankumardharmoju/LeetCode-DSA/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
+## Hash Table
+|  |
+| ------- |
+| [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/shravankumardharmoju/LeetCode-DSA/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/shravankumardharmoju/LeetCode-DSA/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 <!---LeetCode Topics End-->
