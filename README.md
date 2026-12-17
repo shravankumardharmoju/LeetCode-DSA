@@ -25,5 +25,22 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/shravankumardharmoju/LeetCode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/shravankumardharmoju/LeetCode-DSA/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
+## Math
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/shravankumardharmoju/LeetCode-DSA/tree/master/0096-unique-binary-search-trees) |
+## Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/shravankumardharmoju/LeetCode-DSA/tree/master/0096-unique-binary-search-trees) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/shravankumardharmoju/LeetCode-DSA/tree/master/0096-unique-binary-search-trees) |
+## Binary Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/shravankumardharmoju/LeetCode-DSA/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
